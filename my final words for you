@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>for alexei</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Cormorant+Garamond:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg-dark: rgba(10,10,14,0.65);
+      --panel: rgba(18,18,24,0.55);
+      --text: #f4f4f6;
+      --muted: #b7b7c2;
+      --accent: #ffffff;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0}
+    body{
+      font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji";
+      color: var(--text);
+      background: #0b0b0f;
+      overflow:hidden;
+    }
+    /* Background image */
+    .bg{
+      position:fixed; inset:0; z-index:-2;
+      background: url('./background.jpg') center/cover no-repeat fixed;
+      filter: saturate(1) brightness(0.85);
+    }
+    .bg::after{ /* subtle dark overlay */
+      content:""; position:absolute; inset:0;
+      background: radial-gradient(ellipse at center, rgba(0,0,0,0.15), rgba(0,0,0,0.7) 70%);
+    }
+
+    /* Layout */
+    .wrap{position:relative; display:grid; gap:18px; padding:24px; height:100vh; width:100vw;}
+    /* 3 columns on desktop, stacked on mobile */
+    @media (min-width: 980px){
+      .wrap{grid-template-columns: 1.1fr 1fr 0.9fr;}
+    }
+    @media (max-width: 979px){
+      body{overflow:auto}
+      .wrap{grid-template-columns: 1fr; height:auto; min-height:100vh}
+    }
+
+    .panel{
+      background: var(--panel);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      box-shadow: 0 10px 35px rgba(0,0,0,0.35);
+      overflow:hidden;
+    }
+
+    .left, .mid, .right{display:flex; flex-direction:column;}
+
+    .section-title{
+      padding:16px 18px 8px 18px; font-size:13px; letter-spacing:.15em; text-transform:uppercase; color:var(--muted);
+    }
+
+    .media{padding:0 18px 18px 18px}
+    .media img, .media video{width:100%; border-radius:14px; display:block}
+
+    .caption{font-size:13px; color:var(--muted); margin:10px 0 8px 2px}
+
+    .hero-title{
+      font-family: "Cormorant Garamond", serif; font-size:28px; line-height:1.2; letter-spacing: .02em; text-align:center; margin:24px 16px 6px;
+    }
+    .open-btn{
+      align-self:center; margin:14px 0 24px; padding:14px 22px; border-radius:999px;
+      background:#0e0e11; color:#fff; border:1px solid rgba(255,255,255,0.15);
+      cursor:pointer; transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+      box-shadow: 0 8px 24px rgba(0,0,0,.35);
+      font-weight:600; letter-spacing:.04em;
+    }
+    .open-btn:hover{transform:translateY(-1px); background:#131319}
+
+    .letter{padding:0 24px 24px 24px; line-height:1.7; font-size:15px; color:var(--text);}
+    .letter p{margin:0 0 12px}
+    .closing{margin-top:18px; font-style:italic; color:#e8e8ee}
+
+    /* Collapsible letter */
+    .collapsible{max-height:0; overflow:hidden; transition:max-height .8s ease}
+    .collapsible.open{max-height:70vh}
+    .mid{position:relative}
+    .mid .scroll{overflow:auto;}
+
+    /* Right panel (playlist) */
+    .right .media{padding:0 0 18px 0}
+    .playlist{width:100%; border:0; height:420px}
+
+    /* Scrollbars subtle */
+    ::-webkit-scrollbar{width:8px; height:8px}
+    ::-webkit-scrollbar-thumb{background: rgba(255,255,255,.12); border-radius:999px}
+    ::-webkit-scrollbar-track{background: transparent}
+
+    /* Small footer */
+    .footer{position:fixed; bottom:10px; right:14px; font-size:12px; color:var(--muted)}
+  </style>
+</head>
+<body>
+  <div class="bg" aria-hidden="true"></div>
+
+  <div class="wrap">
+    <!-- LEFT PANEL -->
+    <aside class="panel left">
+      <div class="section-title">constellation</div>
+      <div class="media" style="margin-top:-2px">
+        <!-- Replace src with your constellation image file path -->
+        <img src="./constellation.png" alt="Orion constellation" />
+      </div>
+
+      <div class="section-title">fireworks</div>
+      <div class="media">
+        <div class="caption">i really just felt you besides me</div>
+        <!-- Replace src with your fireworks video file path -->
+        <video src="./fireworks.mp4" controls playsinline></video>
+      </div>
+    </aside>
+
+    <!-- MIDDLE PANEL -->
+    <main class="panel mid">
+      <h1 class="hero-title">for alexei</h1>
+      <button class="open-btn" id="openBtn">open me</button>
+      <div id="letter" class="collapsible scroll">
+        <div class="letter">
+          <p>i'll be true to you, all my dreams revolved around you. you were really a part of me. i watched you when you were happy or upset or genuinely we'd share intimate moments with eachother, soon ive started to see you in our future together. i'd invest my love, time, energy, feelings,secrets and special moments with you. i couldnt trade you for anyone. no matter how good or bad they are, its like you're a part of me.  i unconsciously start acting or texing like you do sometimes. it's obvious why you'd be upset over me i mean i never gave you respect by that i mean respect for your time and space. id often overthink that someone might leave me. i wasnt that mature back then so i'd get kind of insecure about everything comparing that im clearly not that visually pleasing compared to them and i do agree on that. so i'd do too much because i was afraid that you'll leave me for someone else but even if you do, please be with someone who's really pretty. i dont want to think that there's someone out there that've given you more emotional intimacy than me i get attached easily. i couldnr detach from you because you were the only guy that really did show effort, loved me and made sweet memories with me and love me with no ego no pride whatsoever even tho idk what you see in me that i dont see in myself. nobody wrote me hand written confessions or just complimented me wiht no lustful intentions but with you it's different you were really sweet to me and i'll forever cherish our little moments forever. whoever ive dated it lasted a few days or a few hours because i'd look at their behaviour and a voice besides me would whisper all the time "alexei wouldnt treat you that way he never would". i stopped talking to other guys stuff and i hated myself for taking that route just as an old way to cope. ive stopped thinking about relationships because you've made a hard emotional impact on me and i can not love anyone else even tho i try or gaslight myself to i cant. i do love you a lot but idk if you trust me anymore or if i'd be comfortable soon to because you've known way too many embarrassing things about me and seen me be extremely embarrassing another one being this one too for. but yes, to me no possible soul is worth you thats why i stopped thinking about romance and love and all. im physically tired to love anyone else ive given you my all. i love your flaws and everything about you. i couldnt just stop talking to you because i still feel responsible for you to this day. deeply</p>
+
+          <p>160 days</p>
+          <p>ive been looking at our old dms our old texts our old voice mails we'd sent eachother at night</p>
+
+          <p>160 days</p>
+          <p>ive been just looking at your status, even tho we dont text as much as before, looking at that green icon lighting up on your profile felt comforting enough. i'd listen along to the songs you'd listen to, it felt nice</p>
+
+          <p>160 days</p>
+          <p>ive been writing about how much i long for you, ive made songs about you, id look for you everywhere i could</p>
+
+          <p>160 days</p>
+          <p>ive been dreaming of you, every single day persay. it's always that one scene us together playing around with the snow during snow fall at night, near a cafe with low warm ray coming from the streetlight. soft music on the background and aroma of coffee and baked goods from nearby cafes. you'd take my hand pull me closer to you and stare at me with warmth in your eyes. telling me sweet nothings and that everything'll be better and you'd wrap your scarf around me and then i'd stop visioning anything further. it did atleast give me purpose to keep living</p>
+
+          <p>i wouldn't sugarcoat things just for my pride, im not good of a person either but i hope you do know that you're worth everything good in this universe.</p>
+
+          <p>i love you, alexei</p>
+
+          <p class="closing">this being my final act of love, after this i'll let you go</p>
+        </div>
+      </div>
+    </main>
+
+    <!-- RIGHT PANEL -->
+    <aside class="panel right">
+      <div class="section-title">playlist</div>
+      <div class="media">
+        <!-- Spotify playlist embed -->
+        <iframe class="playlist" style="border-radius:12px" src="https://open.spotify.com/embed/playlist/5YPAakBlFpTl3xYs2pUhMA?utm_source=generator" frameborder="0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+      </div>
+    </aside>
+  </div>
+
+  <div class="footer">made for you</div>
+
+  <script>
+    const btn = document.getElementById('openBtn');
+    const letter = document.getElementById('letter');
+    btn.addEventListener('click', () => {
+      letter.classList.toggle('open');
+      if(letter.classList.contains('open')){
+        btn.textContent = 'close';
+      }else{
+        btn.textContent = 'open me';
+      }
+    });
+  </script>
+</body>
+</html>
