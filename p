@@ -127,25 +127,6 @@
       <button class="open-btn" id="openBtn">open me</button>
       <div id="letter" class="collapsible scroll">
         <div class="letter">
-          <p>i'll be true to you, all my dreams revolved around you. you were really a part of me. i watched you when you were happy or upset or genuinely we'd share intimate moments with eachother, soon ive started to see you in our future together. i'd invest my love, time, energy, feelings,secrets and special moments with you. i couldnt trade you for anyone. no matter how good or bad they are, its like you're a part of me.  i unconsciously start acting or texing like you do sometimes. it's obvious why you'd be upset over me i mean i never gave you respect by that i mean respect for your time and space. id often overthink that someone might leave me. i wasnt that mature back then so i'd get kind of insecure about everything comparing that im clearly not that visually pleasing compared to them and i do agree on that. so i'd do too much because i was afraid that you'll leave me for someone else but even if you do, please be with someone who's really pretty. i dont want to think that there's someone out there that've given you more emotional intimacy than me i get attached easily. i couldnr detach from you because you were the only guy that really did show effort, loved me and made sweet memories with me and love me with no ego no pride whatsoever even tho idk what you see in me that i dont see in myself. nobody wrote me hand written confessions or just complimented me wiht no lustful intentions but with you it's different you were really sweet to me and i'll forever cherish our little moments forever. whoever ive dated it lasted a few days or a few hours because i'd look at their behaviour and a voice besides me would whisper all the time "alexei wouldnt treat you that way he never would". i stopped talking to other guys stuff and i hated myself for taking that route just as an old way to cope. ive stopped thinking about relationships because you've made a hard emotional impact on me and i can not love anyone else even tho i try or gaslight myself to i cant. i do love you a lot but idk if you trust me anymore or if i'd be comfortable soon to because you've known way too many embarrassing things about me and seen me be extremely embarrassing another one being this one too for. but yes, to me no possible soul is worth you thats why i stopped thinking about romance and love and all. im physically tired to love anyone else ive given you my all. i love your flaws and everything about you. i couldnt just stop talking to you because i still feel responsible for you to this day. deeply</p>
-
-          <p>160 days</p>
-          <p>ive been looking at our old dms our old texts our old voice mails we'd sent eachother at night</p>
-
-          <p>160 days</p>
-          <p>ive been just looking at your status, even tho we dont text as much as before, looking at that green icon lighting up on your profile felt comforting enough. i'd listen along to the songs you'd listen to, it felt nice</p>
-
-          <p>160 days</p>
-          <p>ive been writing about how much i long for you, ive made songs about you, id look for you everywhere i could</p>
-
-          <p>160 days</p>
-          <p>ive been dreaming of you, every single day persay. it's always that one scene us together playing around with the snow during snow fall at night, near a cafe with low warm ray coming from the streetlight. soft music on the background and aroma of coffee and baked goods from nearby cafes. you'd take my hand pull me closer to you and stare at me with warmth in your eyes. telling me sweet nothings and that everything'll be better and you'd wrap your scarf around me and then i'd stop visioning anything further. it did atleast give me purpose to keep living</p>
-
-          <p>i wouldn't sugarcoat things just for my pride, im not good of a person either but i hope you do know that you're worth everything good in this universe.</p>
-
-          <p>i love you, alexei</p>
-
-          <p class="closing">this being my final act of love, after this i'll let you go</p>
         </div>
       </div>
     </main>
